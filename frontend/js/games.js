@@ -27,7 +27,7 @@ function setGameSection(visible) {
 
 function setMessage(message, isError = false) {
     feedbackMessage.textContent = message;
-    feedbackMessage.style.color = isError ? "red" : "black";
+    feedbackMessage.style.color = isError ? "#ff6b6b" : "var(--muted)";
 }
 
 function resetGame() {
