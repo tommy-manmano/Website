@@ -8,46 +8,66 @@
 </head>
 <body>
 
-    <nav>
-        <ul class="navbar">
-            <li><a href ="home.html">Home</a></li>
-            <li><a href ="contact.html">Contact and Links</a></li>
-            <li><a href ="games.html">Games</a></li>
-        </ul>
-    </nav>
-    <br>
-
-    <div class="numGuessDiv">
-        <h2>Number Guessing Game</h2>
-        <p>Come up with a range of numbers, pick one within the range, and I will 
-            try to guess your number.
-        </p>
-
-        <label for="lowerBound">Lower Bound: </label>
-        <input type="number" id="lowerBound" name="lowerBound">
-        
-        <label for="upperBound">Upper Bound: </label>
-        <input type="number" id="upperBound" name="upperBound">
-        <br>
-        
-        <button id="startGameButton" type="button">
-            Start Game
-        </button>
-        <button id="resetGameButton" type="button">
-            Reset Game
-        </button>
-
-        <div id="guessSection" style="display: none; margin-top: 1rem;">
-            <p id="guessPrompt"></p>
-            <p id="boundaryInfo"></p>
-
-            <button id="tooLowButton" type="button">Too low</button>
-            <button id="correctButton" type="button">Correct</button>
-            <button id="tooHighButton" type="button">Too high</button>
-
-            <p id="feedbackMessage"></p>
+    <header class="site-header">
+        <div class="site-brand">
+            <div class="site-logo">TM</div>
+            <div class="site-title">Tommy Manmano</div>
         </div>
-    </div>
+        <nav class="nav-wrap">
+            <ul class="navbar">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="contact.html">Contact and Links</a></li>
+                <li><a class="active" href="games.html">Games</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div>
+                <h1>Games</h1>
+                <p>Small projects and interactive demos — play and explore.</p>
+            </div>
+        </section>
+
+        <section class="games-grid">
+            <article class="game-card" id="number-guess-card">
+                <div class="card-head">
+                    <h3>Number Guessing Game</h3>
+                    <div class="tag">Interactive</div>
+                </div>
+                <p>Choose a numeric range and I'll attempt to guess your number.</p>
+
+                <div class="game-play">
+                    <div class="controls">
+                        <label for="lowerBound">Lower</label>
+                        <input type="number" id="lowerBound" name="lowerBound">
+
+                        <label for="upperBound">Upper</label>
+                        <input type="number" id="upperBound" name="upperBound">
+
+                        <button id="startGameButton" class="btn btn-primary" type="button">Start</button>
+                        <button id="resetGameButton" class="btn btn-ghost" type="button">Reset</button>
+                    </div>
+
+                    <div id="guessSection" style="display: none; margin-top: 1rem;">
+                        <p id="guessPrompt"></p>
+                        <p id="boundaryInfo"></p>
+                        <div class="controls" style="margin-top:.5rem">
+                            <button id="tooLowButton" class="btn btn-ghost" type="button">Too low</button>
+                            <button id="correctButton" class="btn btn-primary" type="button">Correct</button>
+                            <button id="tooHighButton" class="btn btn-ghost" type="button">Too high</button>
+                        </div>
+
+                        <p id="feedbackMessage"></p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <div class="footer">© 2026 Tommy Manmano — Built with care.</div>
+    </main>
+
     <script src="../js/games.js"></script>
 </body>
 </html>
